@@ -2,7 +2,10 @@
 
 Aplicação web de inteligência artificial com backend em Python e Flask integrada a um modelo de linguagem executado localmente.
 
-![L.I.A. Logo](assets/readme/icon.png)
+<p align="center">
+  <img src="assets/readme/icon.png" width="180" alt="L.I.A. Logo">
+</p>
+
 
 > **Observação:** Projeto acadêmico desenvolvido no contexto universitário; credenciais, arquivos de configuração locais e pesos dos modelos não devem ser versionados no repositório.
 
